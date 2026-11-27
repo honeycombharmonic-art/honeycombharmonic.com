@@ -143,3 +143,18 @@
  .catalog-intro { padding-top:28px; padding-bottom:28px; }
  .catalog-intro .prelaunch-note { margin-top:18px; }
 }
+
+/* Formula direction and intended-use guidance, November 2026. */
+.product-directions { display:grid; grid-template-columns:1fr 1.3fr; gap:10%; background:#192b24; scroll-margin-top:100px; }
+.product-directions h2 { font-size:var(--type-heading); }
+.product-directions .eyebrow { color:#e6bf7c; }
+.product-directions p { color:#c4cfbf; }
+.product-directions .fine-print { max-width:45ch; }
+.use-steps { margin:0; padding-left:1.6em; }
+.use-steps li { padding:0 0 26px 12px; }
+.use-steps li:last-child { padding-bottom:0; }
+.use-steps li::marker { color:#e6bf7c; font-weight:500; }
+.use-steps h3 { font-size:var(--type-subhead); margin:0 0 10px; }
+.use-steps p { margin:0; }
+#formula-direction { scroll-margin-top:100px; }
+@media(max-width:760px) { .product-directions { grid-template-columns:1fr; gap:30px; } }

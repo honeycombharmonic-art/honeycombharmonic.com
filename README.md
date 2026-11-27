@@ -13,7 +13,7 @@ Static HTML, CSS, and progressive enhancement scripts. Navigation, reading, prod
 ## Content and assets
 
 - Book excerpts reproduce the canonical original/approved passages. The book remains a manuscript in development.
-- Harmonic Touch uses the October 8 three-shea development architecture. The prelaunch store presents eleven concepts with proposed USD prices, development ingredients, comparison, and launch-interest registration. No final retail prices, release date, assay, finished formula, clinical claims, or tested holder compatibility are asserted.
+- Harmonic Touch uses the November 27 reconciled ingredient direction: four core drafts and a separate Grip additive, all unreleased with percentages unassigned. The prelaunch store presents ten concepts with proposed USD prices, development ingredients, comparison, and launch-interest registration. No final retail prices, release date, assay, finished formula, clinical claims, or tested holder compatibility are asserted.
 - Balm, refill, and Reserve price proposals derive from September 29 planning bands. Pumpable prices include a provisional packaging allowance; book, holder, and Grip prices are new estimates. These are not validated margins or manufacturer quotes.
 - The book, balm, and holder use photorealistic studio visualizations. Current assets use `book-adam-*`, `campaign-adam-*`, `balm-studio-v5-*`, `balm-open-*`, `pump-study-*`, `refill-study-*`, and `holder-studio-v2-*`. Developmental status and cover-concept labels remain visible. The source logos, cap master, and holder CAD are authoritative; artistic pictures do not replace them.
 - The tongue depressor is permanently excluded. The current editable holder scene also excludes the stick and balm dab. Never restore retired stick imagery.
@@ -35,3 +35,7 @@ Commit changes to GitHub and let Netlify build from `main`. Confirm the producti
 The October 20, 2026 redesign was checked at 320, 390, 768, and 1440 CSS pixels, with keyboard navigation, no JavaScript, reduced motion, real 404 behavior, internal routes, and an automated accessibility audit.
 
 The subsequent Apple-referenced dark visual system and production imagery direction are documented in DESIGN.md.
+
+## November 27 ingredient reconciliation
+
+The formula direction is drawn from the reconciled Harmonic Touch Current Ingredient Lists, November 27, 2026. Hemisqualane and refined avocado are included in all five drafts. The bamboo direction is silica in oil, agitated and micron-strained; the purchased sunflower-carried extract is retired. Free oleic acid belongs to the CBD jar only; castor and rosin belong to Grip. Silk and optional oil comparisons remain unelected. The jar’s 10–12 minute working window is an unverified target. Product use sections describe intended routines, not validated development-sample protocols. Existing packaging artwork is preserved and labeled as predating this ingredient revision. Prices, checkout state, artwork, manuscript passages, and launch form behavior are unchanged.
