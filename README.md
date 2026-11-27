@@ -42,6 +42,6 @@ The formula direction is drawn from the reconciled Harmonic Touch Current Ingred
 
 ## November 27 wooden-lid and educational copy update
 
-The current jar images use eight `*-walnut-v2-*` families at 1536 and 800 pixels. Untapered outer walls preserve the sculpted six-scallop closure at the original photographic perspective. The black underside QR and centered reverse text remain. The expanded material guide and product application sequences explain the current ingredients and distinguish intended roles from measured results. Creature Comfort and lip-format development are included without new catalog SKUs, pricing, potency, edition numbers or release claims.
+The seven current jar-top image families use `*-walnut-perspective-v3-*` at 1536 and 800 pixels. The correction preserves the curved six-scallop design and aligns the lid’s orientation and foreshortening with the jar and camera. It replaces the earlier interpretation that changed the outer walls. The black underside QR and centered reverse text remain. The expanded material guide and product application sequences explain the current ingredients and distinguish intended roles from measured results. Creature Comfort and lip-format development are included without new catalog SKUs, pricing, potency, edition numbers or release claims.
 
 Latest correction: jar underside and both pump reverses now carry the current ingredient lists and retain their product QR destinations. Active views and download links use the three `*-current-v4-*` families. No sunflower ingredient or carrier is included.
