@@ -45,3 +45,7 @@ The formula direction is drawn from the reconciled Harmonic Touch Current Ingred
 The seven current jar-top image families use `*-walnut-perspective-v3-*` at 1536 and 800 pixels. The correction preserves the curved six-scallop design and aligns the lid’s orientation and foreshortening with the jar and camera. It replaces the earlier interpretation that changed the outer walls. The black underside QR and centered reverse text remain. The expanded material guide and product application sequences explain the current ingredients and distinguish intended roles from measured results. Creature Comfort and lip-format development are included without new catalog SKUs, pricing, potency, edition numbers or release claims.
 
 Latest correction: jar underside and both pump reverses now carry the current ingredient lists and retain their product QR destinations. Active views and download links use the three `*-current-v4-*` families. No sunflower ingredient or carrier is included.
+
+## Google advertising tag
+
+Google Ads supplied container `GTM-NX7QDBSD` on December 1, 2026. Its installation snippet appears once immediately after `<head>` on every HTML page. `_headers` permits the specific Google Ads endpoints and the SHA-256 hash of the initializer; it does not enable arbitrary inline scripts or eval. If the initializer changes, recompute its CSP hash. Keep the same installation on new pages. The privacy page describes this measurement. Conversion actions and advertising campaigns are managed separately in Google Ads; this code does not create either.
