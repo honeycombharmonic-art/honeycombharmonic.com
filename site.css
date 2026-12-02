@@ -370,3 +370,49 @@ details p { font-size: var(--type-body); line-height: 1.7; margin: 15px 0 0; col
 @media(max-width:1100px){.book-volumes::after,.store-intro::after{display:none}.home-page .intro::after{width:125px;bottom:8px;left:0;opacity:.22}}
 @media(max-width:760px){.bee-signature > .eyebrow::before{width:44px;height:38px;margin:0 10px 0 0}.hero-bee{width:46px;height:40px}.site-footer::before{width:42px;height:38px;margin-bottom:22px}.section.related::after{top:26px;right:18px;width:110px;height:76px;opacity:.25}.home-page .intro::after{display:none}}
 @media print{.hero-bee,.bee-signature > .eyebrow::before,.home-page .intro::after,.book-volumes::after,.store-intro::after,.section.related::after{display:none}}
+
+/* Four sections, with one clear way into the developing project. */
+.section-paths { display:flex; flex-wrap:wrap; justify-content:center; gap:12px 32px; padding:14px var(--pad); background:#18261c; }
+.section-paths a { padding:9px 0; font-size:1rem; text-underline-offset:5px; }
+.philosophy-opening { display:grid; grid-template-columns:1.1fr 1fr; gap:7%; align-items:center; background:#19291f; }
+.philosophy-opening > div { max-width:680px; }
+.philosophy-opening h1 { font-size:var(--type-title); }
+.philosophy-opening figure img { width:100%; border-radius:12px; }
+.philosophy-opening figcaption { margin-top:16px; color:var(--muted); font-size:var(--type-small); }
+.philosophy-opening p:not(.lead):not(.eyebrow), .philosophy-reading p, .profession-section p { max-width:60ch; color:var(--muted); }
+.philosophy-reading, .profession-section, .signup-section { display:grid; grid-template-columns:1fr 1fr; gap:8%; align-items:start; }
+.philosophy-reading { background:#302028; }
+.reading-paths { display:grid; }
+.reading-paths a { display:block; border-top:1px solid var(--line); padding:24px 0; text-decoration:none; }
+.reading-paths a:hover strong { color:var(--gold); }
+.reading-paths strong { display:block; font-size:var(--type-subhead); font-weight:500; margin-bottom:8px; text-decoration:underline; text-underline-offset:6px; }
+.reading-paths span { display:block; color:var(--muted); }
+.profession-section { background:#1b2b2c; }
+.profession-questions ul { padding-left:22px; margin:24px 0 30px; }
+.profession-questions li { padding:8px 0; }
+.join-band { display:grid; grid-template-columns:1.35fr 1fr; gap:8%; align-items:center; background:#302028; }
+.join-band p { max-width:54ch; color:var(--muted); margin-bottom:0; }
+.join-band > div:last-child { display:flex; flex-direction:column; align-items:flex-start; gap:14px; }
+.signup-section { background:#19291f; }
+.signup-section > div { max-width:580px; }
+.signup-form { width:100%; max-width:600px; }
+.signup-form > label:not(.signup-consent) { display:block; margin:22px 0 8px; font-size:1rem; }
+.signup-form > label:first-of-type { margin-top:0; }
+.signup-form label > span, .signup-note { color:var(--muted); }
+.signup-form input:not([type=checkbox]), .signup-form select { width:100%; min-height:48px; background:#101b15; color:var(--ivory); border:1px solid #7f8d78; border-radius:8px; padding:13px 14px; font:inherit; font-size:1rem; }
+.signup-form select { text-overflow:ellipsis; }
+.signup-consent { display:flex; align-items:flex-start; gap:12px; margin:24px 0; font-size:1rem; }
+.signup-consent input { flex-shrink:0; width:20px; height:20px; margin-top:3px; accent-color:var(--gold); }
+.signup-form .button { border:0; }
+.signup-form .button:disabled { opacity:.65; cursor:wait; }
+.signup-status { color:var(--gold); font-size:1rem; margin:18px 0; }
+.signup-note { font-size:var(--type-small); line-height:1.65; }
+.thanks-paths { max-width:720px; margin:40px 0; }
+.catalog-intro .actions { margin-bottom:28px; }
+@media (max-width:760px) {
+  .philosophy-opening, .philosophy-reading, .profession-section, .signup-section, .join-band { grid-template-columns:1fr; gap:36px; }
+  .philosophy-opening { padding-top:64px; }
+  .section-paths { justify-content:flex-start; gap:8px 24px; }
+  .signup-form, .signup-section > div { max-width:none; }
+  .join-band .button { max-width:100%; text-align:center; }
+}

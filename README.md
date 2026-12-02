@@ -49,3 +49,11 @@ Latest correction: jar underside and both pump reverses now carry the current in
 ## Google advertising tag
 
 Google Ads supplied container `GTM-NX7QDBSD` on December 1, 2026. Its installation snippet appears once immediately after `<head>` on every HTML page. `_headers` permits the specific Google Ads endpoints and the SHA-256 hash of the initializer; it does not enable arbitrary inline scripts or eval. If the initializer changes, recompute its CSP hash. Keep the same installation on new pages. The privacy page describes this measurement. Conversion actions and advertising campaigns are managed separately in Google Ads; this code does not create either.
+
+## December 1 four-section site structure
+
+The global navigation is Philosophy, Bodywork, Product Line, and Contact. Philosophy introduces Anson and links to the manuscript and journal; Bodywork distinguishes current practice from the developing professional inquiry. Product detail, the saved launch list and existing launch-interest form retain their original behavior.
+
+Contact contains the static Netlify form honeycomb-community. Required fields are email and explicit email consent; name is optional and interest defaults to the whole project. Links may preselect writing, bodywork or products through the interest query parameter. The success route is /join-thanks. It is an interest signup, not an account, reservation or paid membership. No automated welcome email or publication cadence is promised. Verify form registration and a persisted submission after any form change.
+
+The reference brief is retained in the campaign workspace under outputs/website-funnel-2026-12-01. The structural references are Acquisition.com (offer clarity), SARGA (practice, products and education), OSEA (product explanation), and On Being (a thoughtful introduction to the philosophy). Their claims and results are not adopted as evidence for our products or practice.

@@ -49,3 +49,35 @@ if (new URLSearchParams(location.search).get('review') === '1') {
   review.src = '/review.js';
   document.body.append(review);
 }
+
+// A general entry into Honeycomb Harmonic, independent of the saved product list.
+(() => {
+  const form = document.querySelector('[data-signup-form]');
+  if (!form) return;
+  const interest = new URLSearchParams(location.search).get('interest');
+  const select = form.querySelector('[name="interest"]');
+  if (['all', 'writing', 'bodywork', 'products'].includes(interest)) select.value = interest;
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    const button = form.querySelector('[type="submit"]');
+    const status = form.querySelector('.signup-status');
+    if (button.disabled) return;
+    button.disabled = true;
+    form.setAttribute('aria-busy', 'true');
+    status.textContent = 'Sending your signup…';
+    try {
+      const response = await fetch('/', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+        body: new URLSearchParams(new FormData(form)).toString()
+      });
+      if (!response.ok) throw new Error('Signup failed');
+      location.assign('/join-thanks');
+    } catch {
+      status.textContent = 'Your signup could not be sent. Your details are still here. Please try again or write directly to Anson.';
+      button.disabled = false;
+      form.removeAttribute('aria-busy');
+    }
+  });
+})();
